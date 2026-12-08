@@ -13,8 +13,8 @@ checkbox: true
 date: 2026-12-07
 datetime: 2026-12-07T12:00
 links:
-  - "[[Embed Note]]"
-  - "[[Obsidian features]]"
+  - "[[Embed_note]]"
+  - "[[Obsidian_features]]"
 ---
 # Obsidian features
 
@@ -46,6 +46,12 @@ and forced new lines.
 A very, very, very, very, very, very, very, very, very, very, very, very, very, very, very, very, very, very, very long line (checking for line breaks)
 
 ### Heading levels
+
+# Heading 1
+
+## Heading 2
+
+### Heading 3
 
 #### Heading 4
 
@@ -142,7 +148,7 @@ H<sub>2</sub>O · E = mc<sup>2</sup> · <kbd>Ctrl</kbd> + <kbd>P</kbd> · <mark>
 
 - [x] Completed task
 - [ ] Incomplete task
-- [x] Completed task with **bold** and [[Embed Note|a link]]
+- [x] Completed task with **bold** and [[Embed_note|a link]]
   - [ ] Nested incomplete task
   - [x] Nested completed task
 
@@ -258,15 +264,15 @@ A code block that contains a code block
 
 ### Internal links
 
-[[Embed Note]]
+[[Embed_note]]
 
-[[Embed Note|Link]]
+[[Embed_note|Link]]
 
-[[Embed Note#Section A]]
+[[Embed_note#Section A]]
 
-[[Embed Note#Section A|Link to a heading with an alias]]
+[[Embed_note#Section A|Link to a heading with an alias]]
 
-[[Embed Note#^block-id]]
+[[Embed_note#^block-id]]
 
 [[#Heading levels]]
 
@@ -274,11 +280,11 @@ A code block that contains a code block
 
 [[Nonexistent Note]]
 
-[[Obsidian features#Text styles|Link to a heading of this note]]
+[[Obsidian_features#Text styles|Link to a heading of this note]]
 
-[Markdown-style internal link](Embed%20Note.md)
+[Markdown-style internal link](Embed_note.md)
 
-[Markdown-style internal link to a heading](Embed%20Note.md#Section%20A)
+[Markdown-style internal link to a heading](Embed_note.md#Section%20A)
 
 [[Test Canvas.canvas]] · [[Test Base.base]] · [[sample.pdf]] · [[fletcher-pride-liMvhbUq4Xg-unsplash.jpg]]
 
@@ -300,15 +306,15 @@ This paragraph has a block ID. ^main-block
 
 ### Embedded note
 
-![[Embed Note]]
+![[Embed_note]]
 
 ### Embedded heading
 
-![[Embed Note#Section A]]
+![[Embed_note#Section A]]
 
 ### Embedded block
 
-![[Embed Note#^block-id]]
+![[Embed_note#^block-id]]
 
 ### Embedded image
 
@@ -452,7 +458,7 @@ tag:#tag
 ### Formatting inside a callout
 
 > [!note] Rich content
-> **Bold**, *italic*, ==highlight==, `code`, [[Embed Note|a link]]
+> **Bold**, *italic*, ==highlight==, `code`, [[Embed_note|a link]]
 >
 > - List item one
 > - List item two
@@ -499,8 +505,8 @@ Marie | Curie
 
 | Feature         | Result                                                |
 | --------------- | ----------------------------------------------------- |
-| Link            | [[Embed Note]]                                        |
-| Alias with pipe | [[Embed Note\|Alias]]                                 |
+| Link            | [[Embed_note]]                                        |
+| Alias with pipe | [[Embed_note\|Alias]]                                 |
 | Styles          | **Bold**, *italic*, ~~strike~~, ==highlight==, `code` |
 | Image with pipe | ![[fletcher-pride-liMvhbUq4Xg-unsplash.jpg\|60]]      |
 | Line break      | First<br>Second                                       |
@@ -687,13 +693,13 @@ $$
 
 ### Backlinks and graph
 
-The note [[Embed Note]] links back to this note, so it appears in this note's backlinks and in the graph view.
+The note [[Embed_note]] links back to this note, so it appears in this note's backlinks and in the graph view.
 
 An unlinked mention of Embed Note appears in this sentence.
 
 ### Outgoing links
 
-This note links to [[Embed Note]], [[Test Canvas.canvas]], [[Test Base.base]], and a nonexistent note [[Nonexistent Note]].
+This note links to [[Embed_note]], [[Test Canvas.canvas]], [[Test Base.base]], and a nonexistent note [[Nonexistent Note]].
 
 [^1]: This is a footnote.
 [^note]: This is a named footnote.

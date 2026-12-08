@@ -1,13 +1,13 @@
 ---
 tags:
-  - test
+  - tag
 aliases:
   - Embedded Note
 ---
 
 # Embed Note
 
-Intro paragraph of the embedded note. It links back to [[Obsidian features]].
+Intro paragraph of the embedded note. It links back to [[Obsidian_features]].
 
 ## Section A
 

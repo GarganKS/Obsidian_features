@@ -2,7 +2,7 @@
 	"nodes":[
 		{"id":"g1","type":"group","x":-340,"y":-240,"width":860,"height":540,"color":"5","label":"Group"},
 		{"id":"n3","type":"link","url":"https://obsidian.md","x":-300,"y":0,"width":400,"height":260},
-		{"id":"n2","type":"file","file":"Embed Note.md","x":180,"y":-200,"width":300,"height":200},
+		{"id":"n2","type":"file","file":"Embed_note.md","x":180,"y":-200,"width":300,"height":200},
 		{"id":"n4","type":"file","file":"fletcher-pride-liMvhbUq4Xg-unsplash.jpg","x":180,"y":60,"width":300,"height":200},
 		{"id":"n1","type":"text","text":"# Canvas test\nText node with **markdown**","x":-300,"y":-200,"width":260,"height":120,"color":"1"}
 	],
