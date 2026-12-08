@@ -1,0 +1,17 @@
+filters:
+  and:
+    - file.folder == "Obsidian Feature Test"
+properties:
+  file.name:
+    displayName: Name
+views:
+  - type: table
+    name: All notes
+    order:
+      - file.name
+      - file.ext
+      - file.mtime
+  - type: cards
+    name: Cards
+    order:
+      - file.name
