@@ -298,7 +298,7 @@ A code block that contains a code block
 
 [Markdown-style internal link to a heading](Embed_note.md#Section%20A)
 
-[[Test Canvas.canvas]] · [[Test Base.base]] · [[sample.pdf]] · [[fletcher-pride-liMvhbUq4Xg-unsplash.jpg]]
+[[Test Canvas.canvas]] · [[Test Base.base]] · [[sample.pdf]] · [[image.jpg]]
 
 ### Block reference target
 
@@ -330,13 +330,13 @@ This paragraph has a block ID. ^main-block
 
 ### Embedded image
 
-![[fletcher-pride-liMvhbUq4Xg-unsplash.jpg]]
+![[image.jpg]]
 
-![[fletcher-pride-liMvhbUq4Xg-unsplash.jpg|300]]
+![[image.jpg|300]]
 
-![[fletcher-pride-liMvhbUq4Xg-unsplash.jpg|200x100]]
+![[image.jpg|200x100]]
 
-![image.jpg|150](fletcher-pride-liMvhbUq4Xg-unsplash.jpg)
+![image.jpg|150](image.jpg)
 [Link to the image source](https://unsplash.com/photos/shallow-focus-photo-of-rubiks-cubes-liMvhbUq4Xg)
 
 ### Embedded PDF
@@ -520,7 +520,7 @@ Marie | Curie
 | Link            | [[Embed_note]]                                        |
 | Alias with pipe | [[Embed_note\|Alias]]                                 |
 | Styles          | **Bold**, *italic*, ~~strike~~, ==highlight==, `code` |
-| Image with pipe | ![[fletcher-pride-liMvhbUq4Xg-unsplash.jpg\|60]]      |
+| Image with pipe | ![[image.jpg\|60]]      |
 | Line break      | First<br>Second                                       |
 
 ### Footnotes
