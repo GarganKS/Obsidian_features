@@ -73,6 +73,18 @@ A very, very, very, very, very, very, very, very, very, very, very, very, very, 
 
 ==Highlighted text==
 
+==🔴Highlighting text in different colors==
+
+==🟠Highlighting text in different colors==
+
+==🟡Highlighting text in different colors==
+
+==🟢Highlighting text in different colors==
+
+==🔵Highlighting text in different colors==
+
+==🟣Highlighting text in different colors==
+
 Inline `code` and inline ``code with a backtick ` inside``
 
 ### Quotes
